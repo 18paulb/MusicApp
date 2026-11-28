@@ -9,16 +9,11 @@ export const album = {
   tagline: '7 songs',
   about: `Am I trying to get famous? No. But do I expect people to really like this music? Also no.
 
-  I was looking for a creative outlet and I decided to make more music for fun and also give a sort of "life update".
+  I was looking for a creative outlet and I decided to make more music for fun and also give a life update.
 
-  It's definitely not perfect, I'm lacking a lot of equipment and I have no experience with professionally recording and mixing music, but I'm proud of what I made.
-
-  The reason the album is called "that's life" is to show that living life means going through the highest of highs and the lowest of lows, and while sometimes those experiences hurt, having them means that you truly are experiencing all that life has to offer.
+  The reason the album is called "that's life" is to show that living life means going through the highest of highs and the lowest of lows and that doing so means you are truly experiencing life.
   `,
 }
-
-const placeholderLyrics = 'Add lyrics for this song here.'
-const placeholderAbout = 'Add a few lines about this song here — what it’s about, how it came together, anything you want listeners to know.'
 
 export const tracks = [
   {
@@ -73,9 +68,9 @@ export const tracks = [
       Someone will see me
       Someone will care`,
     about:
-      `This song is about my feelings regarding all the things that I have lost in my life, such as my longtime friends getting married, moving away, and so on. I feel frustrated realizing that I've been left behind, stuck in the same place I've been for a while now, unsure of what to do.
+      `This song is about my feelings regarding all the things that I've lost in my life, most particularly my longtime friends getting married, moving away, and so on, but also other things that were once part of my life. I feel frustrated realizing that I've been left behind, stuck in the same place I've been for a while now, unsure of what to do.
 
-    I think this song is the catchiest on the album, specifically due to the guitar parts. This was the first song I wrote when I decided to make an album. My favorite part is at <timestamp>1:00</timestamp>.
+    I think this song is the catchiest on the album, specifically because of the guitar parts. This was the first song I wrote when I decided to make an album. My favorite part is at <timestamp>1:00</timestamp>.
     `,
   },
   {
@@ -147,7 +142,7 @@ export const tracks = [
       Pulling you closer
       I’ll be at your side till it’s over`,
     about:
-      `The inspiration behind this song was an experience with someone I cared about deeply. We were having a heart-to-heart about something and out of nowhere, she broke down crying.
+      `The inspiration behind this song was an experience with someone I cared about deeply at one point. We were having a heart-to-heart about something and out of nowhere, she broke down crying.
 
     I felt completely and utterly helpless as I frantically tried to think about what to say to help comfort her, but nothing came to mind. I was completely at a loss for words. I just decided to hold her and let her cry, though I felt like a failure knowing that I couldn't say the words that she needed to hear.
 
@@ -227,29 +222,33 @@ export const tracks = [
     Chances
     Chances
 
-    I’m seeing (chances)
-    I’m making (chances)
-    So tired of (chances)
-    Taking all these (chances)
+    Chances
+    Chances
+    Chances
+    Chances
 
-    Maybe next time (chances)
-    It’ll pay out (chances)
-    Can’t stop now (chances)
-    Just one more
+    Chances
+    Chances
+    Chances
+    Chances
 
-    I’m seeing (chances)
-    I’m making (chances)
-    So tired of (chances)
-    Taking all these (chances)
+    Chances
+    Chances
+    Chances
+    Chances
 
-    Maybe next time (chances)
-    It’ll pay out (chances)
-    Can’t stop now (chances)
-    Just one more`,
+    Chances
+    Chances
+    Chances
+    Chances
+    
+    `,
     about: 
     `I don't have a lot to say about this song. It was the last one I wrote and honestly I was going to cut it just because I didn't think it was needed. But I told myself I would write seven songs for this album and so I decided to keep it.
+
+    I tried to make this the most outside of my comfort zone in terms of style, it's pretty simple but it was mostly me messing around trying to center the song around a driving central bass line. 
     
-    I tried to make this the most outside of my comfort zone in terms of style, it's pretty simple but it was mostly me messing around trying to center the song around a driving central bass line.
+    I had more lyrics to the song but I really didn't like how it ended up sounding so I cut it back to be a very simple lyric repetition.
     `,
   },
   {
@@ -280,13 +279,13 @@ export const tracks = [
       All their colors
       No more walls, serenity`,
     about:
-      `This song is about the "masks" that people put on to hide their true selves, making it difficult for others to truly understand what's going on. I've done this myself on occasion, putting on a facade to hide the sadness I've carried from all the losses, disappointments, and challenges I've experienced over the last couple of years.
+      `This song is about the "masks" that people put on to hide their true selves, making it difficult for others to truly understand what's going on. I've done this myself on occasion, putting on a facade to hide the sadness I've felt from some of the challenges I've experienced over the last couple of years.
 
     This song came about from a challenge to myself to incorporate the piano into the album. I wanted a more ethereal sound, so this song has the heaviest vocal effects of any song on the album. I think the prettiest part of the song is the chord progression at the end (<timestamp>1:30</timestamp>).
 
     The piano part is relatively simple, using two chords for the majority of the song. I initially tried to make the part more elaborate, but after listening to "Nothing" by Steve Lacy, I realized that I didn't need to overcomplicate the foundation of the song.
 
-    I intentionally left a mistake in the piano part (<timestamp>1:36</timestamp>) because, in a world where AI is a thing, I think the little mistakes keep things human. Also, I was too lazy to rerecord the part.`
+    I intentionally left a mistake in the piano part (<timestamp>1:36</timestamp>) because, in a world where AI is a thing, I think the little mistakes keep things human. Also, I was too lazy to record the part again.`
   },
   {
     id: 7,
@@ -294,7 +293,21 @@ export const tracks = [
     src: 'thats_life.mp3',
     images: ['/images/thats_life.jpeg'],
     lyrics:
-      `
+    `You just now realized
+    Life ain’t that easy
+    There’s gonna be ups and downs
+    You can’t take it easy
+    You’re gonna be trying to win it all
+    But sometimes those games
+    Aren’t worth the fall
+
+    So many memories
+    Of laughter and smiling
+    Been on top of the world
+    Saw no dark clouds coming
+    life kept on hitting, brought me to my knees
+    What happened to destiny, can we go back please?
+
     That's life
     That’s life
     That’s life
@@ -339,7 +352,16 @@ export const tracks = [
     Now today you're feeling like yourself again
     Take another step and realize, that's life
     `,
-    about: placeholderAbout,
+    about: 
+    `This is the title track and closing song of the album so it took me awhile to figure out how it should go. There are 3 distinct sections, each representing a different feeling of life I've had in the last couple years.
+    
+    The beginning is a lot more optimistic and happy without a lot of worry. It kind of represents my innocence in my early 20s and how carefree life was then.
+    
+    The middle part contains feelings of anger, frustration, and wanting to lash out. I don't think it's wrong to feel these emotions, but I think people let it consume them, which can be really harmful. It took me awhile to figure out how to transition between the softer part of the first section and the harder part of the middle.
+    
+    I think the entire message of the album comes into play in the last section, which is a sort of optimistic acceptance of life and how it can be hard some days and beautiful on others. The lyrics are pretty personal in this section so it was kind of hard for me to be willing to publish them but I think it's important to be an open book.
+    `
+    ,
   }
 ]
 
