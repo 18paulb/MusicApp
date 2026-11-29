@@ -334,13 +334,13 @@ export const tracks = [
     
     Yesterday you wanted to run away
     Thinking that no one would even notice
-    Now today although you still feel lonely
-    Feel the love that comes from all around you
+    Now today things are feeling less lonely
+    See the love that comes from all around you
 
     Yesterday your heart was left broken
     Still avoiding the pain that needed feelin’
-    Now today just maybe you can love again
-    It’s fine to keep on waiting for that someone
+    Now today you're not afraid to feel again
+    Those memories are starting to fade
 
     Yesterday you felt so angry
     Why did God let all of this happen
