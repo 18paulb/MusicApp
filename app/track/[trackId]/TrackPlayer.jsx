@@ -254,35 +254,6 @@ function TrackPlayer({ trackId }) {
           </svg>
           <span>{album.title}</span>
         </Link>
-
-        <a
-          href={`/api/audio/${track.src}`}
-          download={`${track.title}.mp3`}
-          className="track-page__download"
-          aria-label="Download song"
-          aria-disabled={unavailable}
-          onClick={(e) => {
-            if (unavailable) e.preventDefault()
-          }}
-        >
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path
-              d="M12 3v11m0 0l-4-4m4 4l4-4"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-            <path
-              d="M5 19h14"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-            />
-          </svg>
-        </a>
       </div>
 
       <div className="track-page__layout">

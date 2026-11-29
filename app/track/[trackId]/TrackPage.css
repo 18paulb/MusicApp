@@ -39,37 +39,6 @@
   color: var(--text-h);
 }
 
-.track-page__download {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  color: var(--text-dim);
-  text-decoration: none;
-  -webkit-tap-highlight-color: transparent;
-}
-
-.track-page__download svg {
-  width: 20px;
-  height: 20px;
-}
-
-.track-page__download:hover,
-.track-page__download:focus-visible {
-  color: var(--text-h);
-  background: var(--row-hover);
-}
-
-.track-page__download[aria-disabled='true'] {
-  color: var(--text-dim);
-  opacity: 0.35;
-  cursor: default;
-  pointer-events: none;
-}
-
 .track-page__layout {
   width: 100%;
   display: flex;
